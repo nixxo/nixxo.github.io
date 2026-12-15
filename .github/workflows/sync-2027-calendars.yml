@@ -1,0 +1,69 @@
+name: Sync 2027 Calendars
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-2027-calendars
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync 2027 calendars from Codeberg
+        env:
+          API_BASE: https://codeberg.org/api/v1/repos/nixxo/motorsport-calendar-creator/contents
+          REF: calendars
+        run: |
+          set -euo pipefail
+
+          sync_dir() {
+            local src="$1"
+            local dest="$2"
+            local tmpdir
+            mkdir -p "$dest"
+            tmpdir="$(mktemp -d)"
+
+            curl -fsSL "$API_BASE/$src?ref=$REF" \
+              | jq -r '.[] | select(.type=="file" and (.name | endswith(".ics"))) | [.name, .download_url] | @tsv' \
+              > "$tmpdir/list.tsv"
+
+            if [ ! -s "$tmpdir/list.tsv" ]; then
+              echo "No .ics files found for $src" >&2
+              exit 1
+            fi
+
+            while IFS=$'\t' read -r name url; do
+              curl -fsSL "$url" -o "$tmpdir/$name"
+              echo "downloaded $name"
+            done < "$tmpdir/list.tsv"
+
+            find "$dest" -maxdepth 1 -type f -name '*.ics' -delete
+            cp "$tmpdir"/*.ics "$dest"/
+            rm -rf "$tmpdir"
+          }
+
+          sync_dir "calendars/motogp/2027" "calendars/motogp/2027"
+          sync_dir "calendars/wsbk/2027" "calendars/wsbk/2027"
+
+      - name: Commit changes
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- calendars/motogp/2027 calendars/wsbk/2027; then
+            echo "No calendar changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendars/motogp/2027 calendars/wsbk/2027
+          git commit -m "chore: sync 2027 calendars"
+          git push
