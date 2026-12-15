@@ -54,16 +54,33 @@ jobs:
 
           sync_dir "calendars/motogp/2027" "calendars/motogp/2027"
           sync_dir "calendars/wsbk/2027" "calendars/wsbk/2027"
+          sync_dir "calendars/f1/2027" "calendars/f1/2027"
 
       - name: Commit changes
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendars/motogp/2027 calendars/wsbk/2027
-          if git diff --cached --quiet -- calendars/motogp/2027 calendars/wsbk/2027; then
+
+          changed=0
+          commit_if_changed() {
+            local path="$1"
+            local name="$2"
+            git add -A -- "$path"
+            if git diff --cached --quiet -- "$path"; then
+              echo "No calendar changes for $name"
+              return 0
+            fi
+            git commit -m "chore: sync 2027 ${name} calendars"
+            changed=1
+          }
+
+          commit_if_changed "calendars/motogp/2027" "MotoGP"
+          commit_if_changed "calendars/wsbk/2027" "WSBK"
+          commit_if_changed "calendars/f1/2027" "F1"
+
+          if [ "$changed" -eq 0 ]; then
             echo "No calendar changes"
             exit 0
           fi
-          git commit -m "chore: sync 2027 calendars"
           git push

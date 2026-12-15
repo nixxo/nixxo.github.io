@@ -33,6 +33,13 @@ All sessions
 - <a href="wsbk/2027/YR7WC_2027_full.ics">Yamaha R7 World Cup</a>
 - <a href="wsbk/2027/WCR_2027_full.ics">WorldWCR</a>
 
+
+# F1 2027 Calendars
+
+- <a href="f1/2027/F1_2027_full.ics">F1 - All sessions</a>
+- <a href="f1/2027/F1_2027_qualy-and-races.ics">F1 - Qualify + Races Only</a>
+- <a href="f1/2027/F1_2027_races-only.ics">F1 - Races Only</a>
+
 Previous years calendars available as archive here:
 - <a href="2022">2022</a>
 - <a href="2023">2023</a>
