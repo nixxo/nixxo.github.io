@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Sync 2027 calendars from Codeberg
         env:
@@ -58,12 +58,12 @@ jobs:
       - name: Commit changes
         run: |
           set -euo pipefail
-          if git diff --quiet -- calendars/motogp/2027 calendars/wsbk/2027; then
-            echo "No calendar changes"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add calendars/motogp/2027 calendars/wsbk/2027
+          if git diff --cached --quiet -- calendars/motogp/2027 calendars/wsbk/2027; then
+            echo "No calendar changes"
+            exit 0
+          fi
           git commit -m "chore: sync 2027 calendars"
           git push
