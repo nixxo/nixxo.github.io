@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:WorldSPB 2027 full
+X-WR-CALNAME:WorldSPB 2027 full
+DESCRIPTION:Calendar for the 2027 season of the World Sportbike championshi
+ p.\n\nFilter applied: full\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the World Sportbike championsh
+ ip.\n\nFilter applied: full\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Australian Round\nCategory: World Sportbike\nSession: Au
+ stralian Round
+DTEND:20270221T000000Z
+DTSTART:20270219T000000Z
+LOCATION:Phillip Island Grand Prix Circuit\, Phillip Island\, AUS
+SUMMARY:[WorldSPB] Australian Round
+UID:2027-AUS@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-AUS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Portuguese Round\nCategory: World Sportbike\nSession: Po
+ rtuguese Round
+DTEND:20270321T000000Z
+DTSTART:20270319T000000Z
+LOCATION:Autódromo Internacional do Algarve\, Portimão\, POR
+SUMMARY:[WorldSPB] Portuguese Round
+UID:2027-POR@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-POR
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Valencian Round\nCategory: World Sportbike\nSession: Val
+ encian Round
+DTEND:20270404T000000Z
+DTSTART:20270402T000000Z
+LOCATION:Circuito Ricardo Tormo\, Valencia\, ESP
+SUMMARY:[WorldSPB] Valencian Round
+UID:2027-VAL@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-VAL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Dutch Round\nCategory: World Sportbike\nSession: Dutch R
+ ound
+DTEND:20270418T000000Z
+DTSTART:20270416T000000Z
+LOCATION:TT Circuit Assen\, Assen\, NED
+SUMMARY:[WorldSPB] Dutch Round
+UID:2027-NED@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-NED
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Aragon Round\nCategory: World Sportbike\nSession: Arago
+ n Round
+DTEND:20270523T000000Z
+DTSTART:20270521T000000Z
+LOCATION:Motorland Aragón\, Alcañiz\, ESP
+SUMMARY:[WorldSPB] Aragon Round
+UID:2027-ARA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-ARA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Czech Round\nCategory: World Sportbike\nSession: Czech R
+ ound
+DTEND:20270606T000000Z
+DTSTART:20270604T000000Z
+LOCATION:Most Autodrom\, Most\, CZE
+SUMMARY:[WorldSPB] Czech Round
+UID:2027-CZE@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-CZE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Emilia-Romagna Round\nCategory: World Sportbike\nSession
+ : Emilia-Romagna Round
+DTEND:20270620T000000Z
+DTSTART:20270618T000000Z
+LOCATION:Misano Circuit Sic 58\, Misano Adriatico\, ITA
+SUMMARY:[WorldSPB] Emilia-Romagna Round
+UID:2027-ITA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-ITA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: UK Round\nCategory: World Sportbike\nSession: UK Round
+DTEND:20270711T000000Z
+DTSTART:20270709T000000Z
+LOCATION:Donington Park\, Leicestershire\, GBR
+SUMMARY:[WorldSPB] UK Round
+UID:2027-GBR@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-GBR
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: French Round\nCategory: World Sportbike\nSession: Frenc
+ h Round
+DTEND:20270905T000000Z
+DTSTART:20270903T000000Z
+LOCATION:Circuit de Nevers Magny-Cours\, Nièvre\, FRA
+SUMMARY:[WorldSPB] French Round
+UID:2027-FRA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-FRA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Italian Round\nCategory: World Sportbike\nSession: Itali
+ an Round
+DTEND:20270926T000000Z
+DTSTART:20270924T000000Z
+LOCATION:Cremona Circuit\, Cremona\, ITA
+SUMMARY:[WorldSPB] Italian Round
+UID:2027-CRE@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-CRE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Estoril Round\nCategory: World Sportbike\nSession: Estor
+ il Round
+DTEND:20271017T000000Z
+DTSTART:20271015T000000Z
+LOCATION:Circuito Estoril\, Alcabideche\, POR
+SUMMARY:[WorldSPB] Estoril Round
+UID:2027-EST@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-EST
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Chinese Round\nCategory: World Sportbike\nSession: Chine
+ se Round
+DTEND:20271031T000000Z
+DTSTART:20271029T000000Z
+LOCATION:Shanghai International Circuit\, Shanghai\, CHN
+SUMMARY:[WorldSPB] Chinese Round
+UID:2027-SHA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-SHA
+END:VEVENT
+END:VCALENDAR

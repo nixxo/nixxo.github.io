@@ -1,0 +1,358 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:Moto2 2027 full
+X-WR-CALNAME:Moto2 2027 full
+DESCRIPTION:Calendar for the 2027 season of the Moto2 championship.\n\nFilt
+ er applied: full\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the Moto2 championship.\n\nFil
+ ter applied: full\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
+ Practice 1
+DTEND:20270305T044500Z
+DTSTART:20270305T040500Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] FP1 #ThaiGP
+UID:80de09ff-9e89-44e3-90c1-37b29c25b03d@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
+ Practice 2
+DTEND:20270305T080000Z
+DTSTART:20270305T072000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] FP2 #ThaiGP
+UID:d8d80769-8719-4bed-a5df-aa741335f21b@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
+ Practice 3
+DTEND:20270306T041500Z
+DTSTART:20270306T034500Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] FP3 #ThaiGP
+UID:9bfb5df8-4e57-4a7b-a7d0-72546a0d5581@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
+ fying 1
+DTEND:20270306T075500Z
+DTSTART:20270306T074000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] Q1 #ThaiGP
+UID:4a883c3d-0b88-4c8f-9aa3-f519ee365840@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
+ fying 2
+DTEND:20270306T082000Z
+DTSTART:20270306T080500Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] Q2 #ThaiGP
+UID:f3dab76e-3c6d-4ac1-ba35-78b2e901157c@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Race
+DTEND:20270307T070500Z
+DTSTART:20270307T062000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] RAC #ThaiGP
+UID:007df43e-9b92-4744-9a0b-a48f1e0ed3c2@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF QATAR \nCategory: Moto2\nSession: GRAND PR
+ IX OF QATAR 
+DTEND:20270314T150000Z
+DTSTART:20270312T050000Z
+LOCATION:Lusail International Circuit\, Al Wusail\, North Relief Road، Doh
+ a\, Qatar
+SUMMARY:[Moto2] GRAND PRIX OF QATAR  WEEKEND #QatarGP
+UID:e1d60873-b02b-4f4b-bb8c-a7a6c5636d46@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/qatar/e1d60873-b02b-4f4b-
+ bb8c-a7a6c5636d46
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF BRAZIL \nCategory: Moto2\nSession: GRAND P
+ RIX OF BRAZIL 
+DTEND:20270404T210000Z
+DTSTART:20270402T110000Z
+LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna\, Rodovia G
+ O 020 - Km 04 s/n Parque Lozandes - Alphaville Araguaia\, Goiânia - GO\, 
+ 74775-013\, Brazil
+SUMMARY:[Moto2] GRAND PRIX OF BRAZIL  WEEKEND #BrasilGP
+UID:bf5f3555-1a6a-4f3c-9855-eaaeaae5dec0@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/brasil/bf5f3555-1a6a-4f3c
+ -9855-eaaeaae5dec0
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF ARGENTINA\nCategory: Moto2\nSession: GRAN
+ D PRIX OF ARGENTINA
+DTEND:20270411T210000Z
+DTSTART:20270409T110000Z
+LOCATION:Autódromo Oscar y Juan Gálvez\, Av. Coronel Roca 6902\, C1439 Cd
+ ad. Autónoma de Buenos Aires\, Argentina
+SUMMARY:[Moto2] GRAND PRIX OF ARGENTINA WEEKEND #ArgentinanGP
+UID:c10a7ebf-311d-4ad4-9e70-5cdedb820d0e@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/argentina/c10a7ebf-311d-4
+ ad4-9e70-5cdedb820d0e
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF THE UNITED STATES \nCategory: Moto2\nSessi
+ on: GRAND PRIX OF THE UNITED STATES 
+DTEND:20270425T230000Z
+DTSTART:20270423T130000Z
+LOCATION:Circuit Of The Americas\, 9201 Circuit of the Americas Blvd\, Del 
+ Valle\, TX 78617\, USA
+SUMMARY:[Moto2] GRAND PRIX OF THE UNITED STATES  WEEKEND #AmericasGP
+UID:40e6cf1f-72ea-4d93-8e47-3bfbdbcb7482@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/americas/40e6cf1f-72ea-4d
+ 93-8e47-3bfbdbcb7482
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF SPAIN \nCategory: Moto2\nSession: GRAND PR
+ IX OF SPAIN 
+DTEND:20270509T160000Z
+DTSTART:20270507T060000Z
+LOCATION:Circuito de Jerez - Ángel Nieto\, Carretera de Arcos-Jerez de la 
+ Frontera\, Km 10\, 11405 Jerez de la Frontera\, Cádiz\, Spain
+SUMMARY:[Moto2] GRAND PRIX OF SPAIN  WEEKEND #SpanishGP
+UID:a86a970e-bcb1-4f61-a401-6a1d440537a3@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/españa/a86a970e-bcb1-4f6
+ 1-a401-6a1d440537a3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF FRANCE \nCategory: Moto2\nSession: GRAND P
+ RIX OF FRANCE 
+DTEND:20270516T160000Z
+DTSTART:20270514T060000Z
+LOCATION:Le Mans\, Le Mans\, France
+SUMMARY:[Moto2] GRAND PRIX OF FRANCE  WEEKEND #FrenchGP
+UID:4a935298-8a46-4435-9bdb-2a6e0dfac50b@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/france/4a935298-8a46-4435
+ -9bdb-2a6e0dfac50b
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF ITALY \nCategory: Moto2\nSession: GRAND PR
+ IX OF ITALY 
+DTEND:20270530T160000Z
+DTSTART:20270528T060000Z
+LOCATION:Autodromo Internazionale del Mugello\, Località Senni\, 15\, 500
+ 38 Scarperia e San Piero FI\, Italy
+SUMMARY:[Moto2] GRAND PRIX OF ITALY  WEEKEND #ItalianGP
+UID:2dc1370c-ddde-46ad-aae0-556f6660b015@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/italy/2dc1370c-ddde-46ad-
+ aae0-556f6660b015
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF CATALONIA \nCategory: Moto2\nSession: GRAN
+ D PRIX OF CATALONIA 
+DTEND:20270613T160000Z
+DTSTART:20270611T060000Z
+LOCATION:Circuit de Barcelona-Catalunya\, Carrer Mas Moreneta\, s/n\, 08160
+ \, Barcelona\, Spain
+SUMMARY:[Moto2] GRAND PRIX OF CATALONIA  WEEKEND #CatalanGP
+UID:87010858-4f81-4546-9cfb-2bc0684cc849@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/catalonia/87010858-4f81-4
+ 546-9cfb-2bc0684cc849
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF THE NETHERLANDS \nCategory: Moto2\nSession
+ : GRAND PRIX OF THE NETHERLANDS 
+DTEND:20270627T160000Z
+DTSTART:20270625T060000Z
+LOCATION:TT Circuit Assen\, De Haar 9\, 9405 TE Assen\, Netherlands
+SUMMARY:[Moto2] GRAND PRIX OF THE NETHERLANDS  WEEKEND #DutchGP
+UID:42712efa-4a99-4af3-8869-66197fc5248c@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/netherlands/42712efa-4a99
+ -4af3-8869-66197fc5248c
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF GERMANY \nCategory: Moto2\nSession: GRAND 
+ PRIX OF GERMANY 
+DTEND:20270711T160000Z
+DTSTART:20270709T060000Z
+LOCATION:Sachsenring\, Am Sachsenring 2\, 09353 Oberlungwitz\, Germany
+SUMMARY:[Moto2] GRAND PRIX OF GERMANY  WEEKEND #GermanGP
+UID:5c4fc7f1-eeca-4f47-b6ef-9187d17da865@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/germany/5c4fc7f1-eeca-4f4
+ 7-b6ef-9187d17da865
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF CZECHIA \nCategory: Moto2\nSession: GRAND 
+ PRIX OF CZECHIA 
+DTEND:20270718T160000Z
+DTSTART:20270716T060000Z
+LOCATION:CREDITAS Autodrom Brno\, Masarykův okruh 201\, 664 81 Ostrovačic
+ e\, Czechia
+SUMMARY:[Moto2] GRAND PRIX OF CZECHIA  WEEKEND #CzechGP
+UID:519574ff-f733-4630-bbc8-5c8ae7040d16@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/czeck republiky/519574ff-
+ f733-4630-bbc8-5c8ae7040d16
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF GREAT BRITAIN \nCategory: Moto2\nSession: 
+ GRAND PRIX OF GREAT BRITAIN 
+DTEND:20270815T170000Z
+DTSTART:20270813T070000Z
+LOCATION:Silverstone Circuit\, Hilton Garden Inn\, Silverstone Circuit\, To
+ wcester NN12 8TL\, UK
+SUMMARY:[Moto2] GRAND PRIX OF GREAT BRITAIN  WEEKEND #BritishGP
+UID:adb67418-cf62-4369-b074-e998c2e0d951@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/great britain/adb67418-cf
+ 62-4369-b074-e998c2e0d951
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF AUSTRIA \nCategory: Moto2\nSession: GRAND 
+ PRIX OF AUSTRIA 
+DTEND:20270829T160000Z
+DTSTART:20270827T060000Z
+LOCATION:Red Bull Ring - Spielberg\, Red Bull Ring Str. 1\, 8724 Spielberg\
+ , Austria
+SUMMARY:[Moto2] GRAND PRIX OF AUSTRIA  WEEKEND #AustrianGP
+UID:4cbd9219-9732-4f03-9a45-e3dac1d669f4@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/austria/4cbd9219-9732-4f0
+ 3-9a45-e3dac1d669f4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA \nCatego
+ ry: Moto2\nSession: GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA 
+DTEND:20270912T160000Z
+DTSTART:20270910T060000Z
+LOCATION:Misano World Circuit Marco Simoncelli\, Viale Daijiro Kato\, 10\, 
+ 47843 Misano Adriatico RN\, Italy
+SUMMARY:[Moto2] GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA  WEEKEND #S
+ anMarinoGP
+UID:4e69f9e9-fb52-4549-ac1e-1177500d33f8@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/san marino/4e69f9e9-fb52-
+ 4549-ac1e-1177500d33f8
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF ARAGON \nCategory: Moto2\nSession: GRAND P
+ RIX OF ARAGON 
+DTEND:20270919T160000Z
+DTSTART:20270917T060000Z
+LOCATION:MotorLand Aragón\, Crta\, A-2404\, km 1\, 44600\, Teruel\, Spain
+SUMMARY:[Moto2] GRAND PRIX OF ARAGON  WEEKEND #AragonGP
+UID:f119aae5-3e39-4cf3-9801-9fdec5b5c651@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/spain/f119aae5-3e39-4cf3-
+ 9801-9fdec5b5c651
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF PORTUGAL \nCategory: Moto2\nSession: GRAN
+ D PRIX OF PORTUGAL 
+DTEND:20271003T170000Z
+DTSTART:20271001T070000Z
+LOCATION:Autódromo Internacional do Algarve\, Sítio do Escampadinho\, Mex
+ ilhoeira Grande\, 8500-148 Portimão\, Portugal
+SUMMARY:[Moto2] GRAND PRIX OF PORTUGAL  WEEKEND #PortugueseGP
+UID:211e69f0-b521-4df4-95c8-7f890b878a2b@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/portugal/211e69f0-b521-4d
+ f4-95c8-7f890b878a2b
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF JAPAN \nCategory: Moto2\nSession: GRAND PR
+ IX OF JAPAN 
+DTEND:20271017T090000Z
+DTSTART:20271014T230000Z
+LOCATION:Mobility Resort Motegi\, Mobility Resort Motegi\, 120-1 Hiyama\, M
+ otegi\, Haga District\, Tochigi 321-3533\, Japan
+SUMMARY:[Moto2] GRAND PRIX OF JAPAN  WEEKEND #JapaneseGP
+UID:8a664b84-83d8-4eee-9425-e2e9f8af4da5@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/japan/8a664b84-83d8-4eee-
+ 9425-e2e9f8af4da5
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF MALAYSIA \nCategory: Moto2\nSession: GRAN
+ D PRIX OF MALAYSIA 
+DTEND:20271024T100000Z
+DTSTART:20271022T000000Z
+LOCATION:Petronas Sepang International Circuit\, Jalan Pekeliling\, 64000 S
+ epang\, Selangor\, Malaysia
+SUMMARY:[Moto2] GRAND PRIX OF MALAYSIA  WEEKEND #MalaysianGP
+UID:440d38d4-f8db-41fc-810d-a0eb6edcbe7f@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/malaysia/440d38d4-f8db-41
+ fc-810d-a0eb6edcbe7f
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF INDONESIA \nCategory: Moto2\nSession: GRAN
+ D PRIX OF INDONESIA 
+DTEND:20271031T100000Z
+DTSTART:20271029T000000Z
+LOCATION:Pertamina Mandalika International Circuit\, Lombok\, West Nusa Ten
+ ggara\, Indonesia
+SUMMARY:[Moto2] GRAND PRIX OF INDONESIA  WEEKEND #IndonesianGP
+UID:5eabdb09-9562-48c5-b570-95f45340662c@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/indonesia/5eabdb09-9562-4
+ 8c5-b570-95f45340662c
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF AUSTRALIA \nCategory: Moto2\nSession: GRAN
+ D PRIX OF AUSTRALIA 
+DTEND:20271114T070000Z
+DTSTART:20271111T210000Z
+LOCATION:Adelaide Street Circuit\, Adelaide SA\, Australia
+SUMMARY:[Moto2] GRAND PRIX OF AUSTRALIA  WEEKEND #AustralianGP
+UID:de1c5927-dde4-4b23-ae70-7e2ab9320bf7@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/australia/de1c5927-dde4-4
+ b23-ae70-7e2ab9320bf7
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161903Z
+DESCRIPTION:Round: GRAND PRIX OF VALENCIA\nCategory: Moto2\nSession: GRAND 
+ PRIX OF VALENCIA
+DTEND:20271128T170000Z
+DTSTART:20271126T070000Z
+LOCATION:Circuit Ricardo Tormo\, Salida\, Autovía del Este\, 334\, 46380 M
+ adrid\, Valencia\, Spain
+SUMMARY:[Moto2] GRAND PRIX OF VALENCIA WEEKEND #ValenciaGP
+UID:196eecc2-c3c7-41d5-a472-fbe01d8515bb@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/valencia/196eecc2-c3c7-41
+ d5-a472-fbe01d8515bb
+END:VEVENT
+END:VCALENDAR

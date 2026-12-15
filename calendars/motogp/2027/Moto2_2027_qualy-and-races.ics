@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:Moto2 2027 qualy-and-races
+X-WR-CALNAME:Moto2 2027 qualy-and-races
+DESCRIPTION:Calendar for the 2027 season of the Moto2 championship.\n\nFilt
+ er applied: qualy-and-races\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the Moto2 championship.\n\nFil
+ ter applied: qualy-and-races\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
+ fying 1
+DTEND:20270306T075500Z
+DTSTART:20270306T074000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] Q1 #ThaiGP
+UID:4a883c3d-0b88-4c8f-9aa3-f519ee365840@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
+ fying 2
+DTEND:20270306T082000Z
+DTSTART:20270306T080500Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] Q2 #ThaiGP
+UID:f3dab76e-3c6d-4ac1-ba35-78b2e901157c@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Race
+DTEND:20270307T070500Z
+DTSTART:20270307T062000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] RAC #ThaiGP
+UID:007df43e-9b92-4744-9a0b-a48f1e0ed3c2@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+END:VCALENDAR

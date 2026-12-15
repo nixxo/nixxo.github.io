@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:Moto3 2027 races-only
+X-WR-CALNAME:Moto3 2027 races-only
+DESCRIPTION:Calendar for the 2027 season of the Moto3 championship.\n\nFilt
+ er applied: races-only\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the Moto3 championship.\n\nFil
+ ter applied: races-only\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto3\nSession: Race
+DTEND:20270307T054500Z
+DTSTART:20270307T050000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto3] RAC #ThaiGP
+UID:13ea6017-191a-4cb9-95d3-6459ac7a7b8a@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+END:VCALENDAR

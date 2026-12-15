@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:MotoGP 2027 qualy-and-races
+X-WR-CALNAME:MotoGP 2027 qualy-and-races
+DESCRIPTION:Calendar for the 2027 season of the MotoGP championship.\n\nFil
+ ter applied: qualy-and-races\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the MotoGP championship.\n\nFi
+ lter applied: qualy-and-races\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: MotoGP\nSession: Qual
+ ifying 1
+DTEND:20270306T051500Z
+DTSTART:20270306T050000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[MotoGP] Q1 #ThaiGP
+UID:eef5dceb-937d-4705-a286-1ea881ebe7d4@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: MotoGP\nSession: Qual
+ ifying 2
+DTEND:20270306T054000Z
+DTSTART:20270306T052500Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[MotoGP] Q2 #ThaiGP
+UID:5ef774f9-470f-4ef8-829c-f144ba1ef77c@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: MotoGP\nSession: Tiss
+ ot Sprint
+DTEND:20270306T094500Z
+DTSTART:20270306T090000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[MotoGP] SPR #ThaiGP
+UID:3a7f6242-e30d-446f-b300-08d9a8391ce0@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: MotoGP\nSession: Gran
+ d Prix
+DTEND:20270307T084500Z
+DTSTART:20270307T080000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[MotoGP] RAC #ThaiGP
+UID:1af705c9-5efb-4a60-8170-785c007179f8@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+END:VCALENDAR

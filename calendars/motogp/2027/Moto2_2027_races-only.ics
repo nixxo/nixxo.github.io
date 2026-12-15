@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:Moto2 2027 races-only
+X-WR-CALNAME:Moto2 2027 races-only
+DESCRIPTION:Calendar for the 2027 season of the Moto2 championship.\n\nFilt
+ er applied: races-only\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the Moto2 championship.\n\nFil
+ ter applied: races-only\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261215T053805Z
+DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Race
+DTEND:20270307T070500Z
+DTSTART:20270307T062000Z
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
+ g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+SUMMARY:[Moto2] RAC #ThaiGP
+UID:007df43e-9b92-4744-9a0b-a48f1e0ed3c2@codeberg.org_nixxo
+URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
+ 9c-a330-42176595b117
+END:VEVENT
+END:VCALENDAR

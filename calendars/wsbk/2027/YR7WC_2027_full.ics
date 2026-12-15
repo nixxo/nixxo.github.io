@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ICALENDAR-RS
+CALSCALE:GREGORIAN
+NAME:R7 World Cup 2027 full
+X-WR-CALNAME:R7 World Cup 2027 full
+DESCRIPTION:Calendar for the 2027 season of the Yamaha R7 BLU CRU World Cu
+ p championship.\n\nFilter applied: full\n\n by nixxo
+X-WR-CALDESC:Calendar for the 2027 season of the Yamaha R7 BLU CRU World Cu
+ p championship.\n\nFilter applied: full\n\n by nixxo
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Australian Round\nCategory: Yamaha R7 BLU CRU World Cup\
+ nSession: Australian Round
+DTEND:20270221T000000Z
+DTSTART:20270219T000000Z
+LOCATION:Phillip Island Grand Prix Circuit\, Phillip Island\, AUS
+SUMMARY:[R7 World Cup] Australian Round
+UID:2027-AUS@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-AUS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Portuguese Round\nCategory: Yamaha R7 BLU CRU World Cup\
+ nSession: Portuguese Round
+DTEND:20270321T000000Z
+DTSTART:20270319T000000Z
+LOCATION:Autódromo Internacional do Algarve\, Portimão\, POR
+SUMMARY:[R7 World Cup] Portuguese Round
+UID:2027-POR@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-POR
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Valencian Round\nCategory: Yamaha R7 BLU CRU World Cup\n
+ Session: Valencian Round
+DTEND:20270404T000000Z
+DTSTART:20270402T000000Z
+LOCATION:Circuito Ricardo Tormo\, Valencia\, ESP
+SUMMARY:[R7 World Cup] Valencian Round
+UID:2027-VAL@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-VAL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Dutch Round\nCategory: Yamaha R7 BLU CRU World Cup\nSess
+ ion: Dutch Round
+DTEND:20270418T000000Z
+DTSTART:20270416T000000Z
+LOCATION:TT Circuit Assen\, Assen\, NED
+SUMMARY:[R7 World Cup] Dutch Round
+UID:2027-NED@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-NED
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Aragon Round\nCategory: Yamaha R7 BLU CRU World Cup\nSes
+ sion: Aragon Round
+DTEND:20270523T000000Z
+DTSTART:20270521T000000Z
+LOCATION:Motorland Aragón\, Alcañiz\, ESP
+SUMMARY:[R7 World Cup] Aragon Round
+UID:2027-ARA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-ARA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Czech Round\nCategory: Yamaha R7 BLU CRU World Cup\nSess
+ ion: Czech Round
+DTEND:20270606T000000Z
+DTSTART:20270604T000000Z
+LOCATION:Most Autodrom\, Most\, CZE
+SUMMARY:[R7 World Cup] Czech Round
+UID:2027-CZE@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-CZE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Emilia-Romagna Round\nCategory: Yamaha R7 BLU CRU World 
+ Cup\nSession: Emilia-Romagna Round
+DTEND:20270620T000000Z
+DTSTART:20270618T000000Z
+LOCATION:Misano Circuit Sic 58\, Misano Adriatico\, ITA
+SUMMARY:[R7 World Cup] Emilia-Romagna Round
+UID:2027-ITA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-ITA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: UK Round\nCategory: Yamaha R7 BLU CRU World Cup\nSession
+ : UK Round
+DTEND:20270711T000000Z
+DTSTART:20270709T000000Z
+LOCATION:Donington Park\, Leicestershire\, GBR
+SUMMARY:[R7 World Cup] UK Round
+UID:2027-GBR@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-GBR
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: French Round\nCategory: Yamaha R7 BLU CRU World Cup\nSes
+ sion: French Round
+DTEND:20270905T000000Z
+DTSTART:20270903T000000Z
+LOCATION:Circuit de Nevers Magny-Cours\, Nièvre\, FRA
+SUMMARY:[R7 World Cup] French Round
+UID:2027-FRA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-FRA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Italian Round\nCategory: Yamaha R7 BLU CRU World Cup\nSe
+ ssion: Italian Round
+DTEND:20270926T000000Z
+DTSTART:20270924T000000Z
+LOCATION:Cremona Circuit\, Cremona\, ITA
+SUMMARY:[R7 World Cup] Italian Round
+UID:2027-CRE@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-CRE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Estoril Round\nCategory: Yamaha R7 BLU CRU World Cup\nSe
+ ssion: Estoril Round
+DTEND:20271017T000000Z
+DTSTART:20271015T000000Z
+LOCATION:Circuito Estoril\, Alcabideche\, POR
+SUMMARY:[R7 World Cup] Estoril Round
+UID:2027-EST@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-EST
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T161904Z
+DESCRIPTION:Round: Chinese Round\nCategory: Yamaha R7 BLU CRU World Cup\nSe
+ ssion: Chinese Round
+DTEND:20271031T000000Z
+DTSTART:20271029T000000Z
+LOCATION:Shanghai International Circuit\, Shanghai\, CHN
+SUMMARY:[R7 World Cup] Chinese Round
+UID:2027-SHA@codeberg.org_nixxo
+URL:https://www.worldsbk.com/en/calendar/event/2027-SHA
+END:VEVENT
+END:VCALENDAR
