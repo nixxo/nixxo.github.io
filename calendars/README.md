@@ -1,4 +1,4 @@
-# MotoGP 2026 Calendars
+# MotoGP 2027 Calendars
 
 MotoGP.com provides an official ICS file for the calendar. It's available <a href="https://www.motogp.com/en/calendar">here</a>. It requires an account.
 
@@ -26,7 +26,7 @@ Races Only
 - <a href="motogp/2026/Baggers_sprint-and-race_2026_calendar.ics">Baggers</a>
 
 
-# WorldSBK 2026 Calendars
+# WorldSBK 2027 Calendars
 
 ICS files extracted from <a href="https://www.worldsbk.com/en/calendar">https://www.worldsbk.com/en/calendar</a>
 
@@ -51,12 +51,8 @@ Races Only
 - <a href="wsbk/2026/R3 bLU cRU Champ_races_2026_calendar.ics">R3 bLU cRU Champ</a>
 - <a href="wsbk/2026/WorldWCR_races_2024_calendar.ics">WorldWCR</a>
 
-
-You can find alternatives calendars at <a href="https://mototiming.live/">mototiming.live</a> or at <a href="https://rushsync.com/">rushsync.com</a>
-
-
 Previous years calendars available as archive here:
 - <a href="2022">2022</a>
 - <a href="2023">2023</a>
 - <a href="2024">2024</a>
-- <a href="2024">2025</a>
+- <a href="2025">2025</a>

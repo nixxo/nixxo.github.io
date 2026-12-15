@@ -23,10 +23,10 @@ All sessions
 - <a href="../wsbk/2022/WorldSBK_2022_calendar.ics">WorldSBK</a>
 - <a href="../wsbk/2022/WorldSSP_2022_calendar.ics">WorldSSP</a>
 - <a href="../wsbk/2022/WorldSSP300_2022_calendar.ics">WorldSSP300</a>
-- <a href="../wsbk/2022/R3 bLU cRU Champ_2022_calendar.ics">R3 bLU cRU Champ</a>
+- <a href="../wsbk/2022/R3 bLU cRU Cup_2022_calendar.ics">R3 bLU cRU Champ</a>
 
 Superpole + Races Only
 - <a href="../wsbk/2022/WorldSBK_filtered_2022_calendar.ics">WorldSBK</a>
 - <a href="../wsbk/2022/WorldSSP_filtered_2022_calendar.ics">WorldSSP</a>
 - <a href="../wsbk/2022/WorldSSP300_filtered_2022_calendar.ics">WorldSSP300</a>
-- <a href="../wsbk/2022/R3 bLU cRU Champ_filtered_2022_calendar.ics">R3 bLU cRU Champ</a>
+- <a href="../wsbk/2022/R3 bLU cRU Cup_filtered_2022_calendar.ics">R3 bLU cRU Champ</a>

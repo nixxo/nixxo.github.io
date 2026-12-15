@@ -36,3 +36,7 @@ Superpole + Races Only
 - <a href="../wsbk/2023/WorldSSP_filtered_2023_calendar.ics">WorldSSP</a>
 - <a href="../wsbk/2023/WorldSSP300_filtered_2023_calendar.ics">WorldSSP300</a>
 - <a href="../wsbk/2023/R3 bLU cRU Champ_filtered_2023_calendar.ics">R3 bLU cRU Champ</a>
+
+
+Previous year calendars available as archive here:
+- <a href="../2022">2022</a>

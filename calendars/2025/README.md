@@ -53,11 +53,10 @@ Races Only
 - <a href="../wsbk/2025/WorldSSP_races_2025_calendar.ics">WorldSSP</a>
 - <a href="../wsbk/2025/WorldSSP300_races_2025_calendar.ics">WorldSSP300</a>
 - <a href="../wsbk/2025/R3 BLU CRU World Cup_races_2025_calendar.ics">R3 BLU CRU World Cup</a>
-- <a href="../wsbk/2025/WorldWCR_races_2024_calendar.ics">WorldWCR</a>
+- <a href="../wsbk/2025/WorldWCR_races_2025_calendar.ics">WorldWCR</a>
 
 
 Previous years calendars available as archive here:
-- <a href="2022">2022</a>
-- <a href="2023">2023</a>
-- <a href="2024">2024</a>
-- <a href="2025">2024</a>
+- <a href="../2022">2022</a>
+- <a href="../2023">2023</a>
+- <a href="../2024">2024</a>
