@@ -9,84 +9,84 @@ DESCRIPTION:Calendar for the 2027 season of the Moto2 championship.\n\nFilt
 X-WR-CALDESC:Calendar for the 2027 season of the Moto2 championship.\n\nFil
  ter applied: full\n\n by nixxo
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
  Practice 1
 DTEND:20270305T044500Z
 DTSTART:20270305T040500Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] FP1 #ThaiGP
 UID:80de09ff-9e89-44e3-90c1-37b29c25b03d@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
  Practice 2
 DTEND:20270305T080000Z
 DTSTART:20270305T072000Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] FP2 #ThaiGP
 UID:d8d80769-8719-4bed-a5df-aa741335f21b@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Free 
  Practice 3
 DTEND:20270306T041500Z
 DTSTART:20270306T034500Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] FP3 #ThaiGP
 UID:9bfb5df8-4e57-4a7b-a7d0-72546a0d5581@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
  fying 1
 DTEND:20270306T075500Z
 DTSTART:20270306T074000Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] Q1 #ThaiGP
 UID:4a883c3d-0b88-4c8f-9aa3-f519ee365840@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Quali
  fying 2
 DTEND:20270306T082000Z
 DTSTART:20270306T080500Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] Q2 #ThaiGP
 UID:f3dab76e-3c6d-4ac1-ba35-78b2e901157c@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF THAILAND \nCategory: Moto2\nSession: Race
 DTEND:20270307T070500Z
 DTSTART:20270307T062000Z
-LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Muean
- g Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
+LOCATION:Chang International Circuit\, 30\, 2\, Tambon Isan\, Amphoe Mueang
+  Buri Ram\, Chang Wat Buri Ram 31000\, Thailand
 SUMMARY:[Moto2] RAC #ThaiGP
 UID:007df43e-9b92-4744-9a0b-a48f1e0ed3c2@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/thailand/8ab8c4e8-5069-49
  9c-a330-42176595b117
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T053805Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF QATAR \nCategory: Moto2\nSession: GRAND PR
  IX OF QATAR 
 DTEND:20270314T150000Z
@@ -99,23 +99,23 @@ URL:https://www.motogp.com/en/calendar/2027/event/qatar/e1d60873-b02b-4f4b-
  bb8c-a7a6c5636d46
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF BRAZIL \nCategory: Moto2\nSession: GRAND P
  RIX OF BRAZIL 
 DTEND:20270404T210000Z
 DTSTART:20270402T110000Z
-LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna\, Rodovia G
- O 020 - Km 04 s/n Parque Lozandes - Alphaville Araguaia\, Goiânia - GO\, 
- 74775-013\, Brazil
+LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna\, Rodovia GO
+  020 - Km 04 s/n Parque Lozandes - Alphaville Araguaia\, Goiânia - GO\, 7
+ 4775-013\, Brazil
 SUMMARY:[Moto2] GRAND PRIX OF BRAZIL  WEEKEND #BrasilGP
 UID:bf5f3555-1a6a-4f3c-9855-eaaeaae5dec0@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/brasil/bf5f3555-1a6a-4f3c
  -9855-eaaeaae5dec0
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
-DESCRIPTION:Round: GRAND PRIX OF ARGENTINA\nCategory: Moto2\nSession: GRAN
- D PRIX OF ARGENTINA
+DTSTAMP:20261229T043217Z
+DESCRIPTION:Round: GRAND PRIX OF ARGENTINA\nCategory: Moto2\nSession: GRAND
+  PRIX OF ARGENTINA
 DTEND:20270411T210000Z
 DTSTART:20270409T110000Z
 LOCATION:Autódromo Oscar y Juan Gálvez\, Av. Coronel Roca 6902\, C1439 Cd
@@ -164,20 +164,20 @@ URL:https://www.motogp.com/en/calendar/2027/event/france/4a935298-8a46-4435
  -9bdb-2a6e0dfac50b
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF ITALY \nCategory: Moto2\nSession: GRAND PR
  IX OF ITALY 
 DTEND:20270530T160000Z
 DTSTART:20270528T060000Z
-LOCATION:Autodromo Internazionale del Mugello\, Località Senni\, 15\, 500
- 38 Scarperia e San Piero FI\, Italy
+LOCATION:Autodromo Internazionale del Mugello\, Località Senni\, 15\, 5003
+ 8 Scarperia e San Piero FI\, Italy
 SUMMARY:[Moto2] GRAND PRIX OF ITALY  WEEKEND #ItalianGP
 UID:2dc1370c-ddde-46ad-aae0-556f6660b015@codeberg.org_nixxo
 URL:https://www.motogp.com/en/calendar/2027/event/italy/2dc1370c-ddde-46ad-
  aae0-556f6660b015
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
+DTSTAMP:20261229T043217Z
 DESCRIPTION:Round: GRAND PRIX OF CATALONIA \nCategory: Moto2\nSession: GRAN
  D PRIX OF CATALONIA 
 DTEND:20270613T160000Z
@@ -279,9 +279,9 @@ URL:https://www.motogp.com/en/calendar/2027/event/spain/f119aae5-3e39-4cf3-
  9801-9fdec5b5c651
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
-DESCRIPTION:Round: GRAND PRIX OF PORTUGAL \nCategory: Moto2\nSession: GRAN
- D PRIX OF PORTUGAL 
+DTSTAMP:20261229T043217Z
+DESCRIPTION:Round: GRAND PRIX OF PORTUGAL \nCategory: Moto2\nSession: GRAND
+  PRIX OF PORTUGAL 
 DTEND:20271003T170000Z
 DTSTART:20271001T070000Z
 LOCATION:Autódromo Internacional do Algarve\, Sítio do Escampadinho\, Mex
@@ -305,9 +305,9 @@ URL:https://www.motogp.com/en/calendar/2027/event/japan/8a664b84-83d8-4eee-
  9425-e2e9f8af4da5
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161903Z
-DESCRIPTION:Round: GRAND PRIX OF MALAYSIA \nCategory: Moto2\nSession: GRAN
- D PRIX OF MALAYSIA 
+DTSTAMP:20261229T043217Z
+DESCRIPTION:Round: GRAND PRIX OF MALAYSIA \nCategory: Moto2\nSession: GRAND
+  PRIX OF MALAYSIA 
 DTEND:20271024T100000Z
 DTSTART:20271022T000000Z
 LOCATION:Petronas Sepang International Circuit\, Jalan Pekeliling\, 64000 S
