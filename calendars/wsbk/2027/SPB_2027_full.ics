@@ -53,9 +53,9 @@ UID:2027-NED@codeberg.org_nixxo
 URL:https://www.worldsbk.com/en/calendar/event/2027-NED
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161904Z
-DESCRIPTION:Round: Aragon Round\nCategory: World Sportbike\nSession: Arago
- n Round
+DTSTAMP:20261229T043219Z
+DESCRIPTION:Round: Aragon Round\nCategory: World Sportbike\nSession: Aragon
+  Round
 DTEND:20270523T000000Z
 DTSTART:20270521T000000Z
 LOCATION:Motorland Aragón\, Alcañiz\, ESP
@@ -96,9 +96,9 @@ UID:2027-GBR@codeberg.org_nixxo
 URL:https://www.worldsbk.com/en/calendar/event/2027-GBR
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T161904Z
-DESCRIPTION:Round: French Round\nCategory: World Sportbike\nSession: Frenc
- h Round
+DTSTAMP:20261229T043219Z
+DESCRIPTION:Round: French Round\nCategory: World Sportbike\nSession: French
+  Round
 DTEND:20270905T000000Z
 DTSTART:20270903T000000Z
 LOCATION:Circuit de Nevers Magny-Cours\, Nièvre\, FRA

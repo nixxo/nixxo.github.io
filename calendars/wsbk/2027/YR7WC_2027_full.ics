@@ -4,12 +4,12 @@ PRODID:ICALENDAR-RS
 CALSCALE:GREGORIAN
 NAME:R7 World Cup 2027 full
 X-WR-CALNAME:R7 World Cup 2027 full
-DESCRIPTION:Calendar for the 2027 season of the Yamaha R7 BLU CRU World Cu
- p championship.\n\nFilter applied: full\n\n by nixxo
+DESCRIPTION:Calendar for the 2027 season of the Yamaha R7 BLU CRU World Cup
+  championship.\n\nFilter applied: full\n\n by nixxo
 X-WR-CALDESC:Calendar for the 2027 season of the Yamaha R7 BLU CRU World Cu
  p championship.\n\nFilter applied: full\n\n by nixxo
 BEGIN:VEVENT
-DTSTAMP:20261211T161904Z
+DTSTAMP:20261229T043219Z
 DESCRIPTION:Round: Australian Round\nCategory: Yamaha R7 BLU CRU World Cup\
  nSession: Australian Round
 DTEND:20270221T000000Z
