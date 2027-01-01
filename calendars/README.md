@@ -33,8 +33,24 @@ All sessions
 - <a href="wsbk/2027/YR7WC_2027_full.ics">Yamaha R7 World Cup</a>
 - <a href="wsbk/2027/WCR_2027_full.ics">WorldWCR</a>
 
+Qualify + Races Only
+- <a href="wsbk/2027/SBK_2027_qualy-and-races.ics">WorldSBK</a>
+- <a href="wsbk/2027/SSP_2027_qualy-and-races.ics">WorldSSP</a>
+- <a href="wsbk/2027/SPB_2027_qualy-and-races.ics">WorldSPB</a>
+- <a href="wsbk/2027/YR7WC_2027_qualy-and-races.ics">Yamaha R7 World Cup</a>
+- <a href="wsbk/2027/WCR_2027_qualy-and-races.ics">WorldWCR</a>
+
+Races Only
+- <a href="wsbk/2027/SBK_2027_races-only.ics">WorldSBK</a>
+- <a href="wsbk/2027/SSP_2027_races-only.ics">WorldSSP</a>
+- <a href="wsbk/2027/SPB_2027_races-only.ics">WorldSPB</a>
+- <a href="wsbk/2027/YR7WC_2027_races-only.ics">Yamaha R7 World Cup</a>
+- <a href="wsbk/2027/WCR_2027_races-only.ics">WorldWCR</a>
+
 
 # F1 2027 Calendars
+
+ICS files extracted from <a href="https://www.formula1.com/en/racing/2027">https://www.formula1.com/en/racing/2027</a>
 
 - <a href="f1/2027/F1_2027_full.ics">F1 - All sessions</a>
 - <a href="f1/2027/F1_2027_qualy-and-races.ics">F1 - Qualify + Races Only</a>
