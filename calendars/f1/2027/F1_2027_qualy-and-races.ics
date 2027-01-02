@@ -9,51 +9,51 @@ DESCRIPTION:Formula 1 2027 season calendar.\n\nFilter: qualy-and-races\n\nC
 X-WR-CALDESC:Formula 1 2027 season calendar.\n\nFilter: qualy-and-races\n\n
  Created by nixxo
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027\nSession: Spr
  int Qualifying
 DTEND:20270312T161400Z
 DTSTART:20270312T153000Z
-LOCATION:Bahrain\, Bahrain
+LOCATION:Sakhir\, Bahrain
 SUMMARY:[F1] Sprint Qualifying - Bahrain Grand Prix
 UID:f1-2027-bahrain-Sprint-Qualifying@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/bahrain
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027\nSession: Spr
  int
 DTEND:20270313T130000Z
 DTSTART:20270313T120000Z
-LOCATION:Bahrain\, Bahrain
+LOCATION:Sakhir\, Bahrain
 SUMMARY:[F1] Sprint - Bahrain Grand Prix
 UID:f1-2027-bahrain-Sprint@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/bahrain
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027\nSession: Qua
  lifying
 DTEND:20270313T170000Z
 DTSTART:20270313T160000Z
-LOCATION:Bahrain\, Bahrain
+LOCATION:Sakhir\, Bahrain
 SUMMARY:[F1] Qualifying - Bahrain Grand Prix
 UID:f1-2027-bahrain-Qualifying@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/bahrain
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027\nSession: Rac
  e
 DTEND:20270314T170000Z
 DTSTART:20270314T150000Z
-LOCATION:Bahrain\, Bahrain
+LOCATION:Sakhir\, Bahrain
 SUMMARY:[F1] Race - Bahrain Grand Prix
 UID:f1-2027-bahrain-Race@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/bahrain
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027\nSession: Qu
  alifying
 DTEND:20270320T180000Z
@@ -184,28 +184,28 @@ UID:f1-2027-china-Race@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/china
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027\nSession: Qual
  ifying
 DTEND:20270501T210000Z
 DTSTART:20270501T200000Z
-LOCATION:Miami Gardens\, United States
+LOCATION:Miami\, United States
 SUMMARY:[F1] Qualifying - Miami Grand Prix
 UID:f1-2027-miami-Qualifying@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/miami
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027\nSession: Race
 DTEND:20270502T220000Z
 DTSTART:20270502T200000Z
-LOCATION:Miami Gardens\, United States
+LOCATION:Miami\, United States
 SUMMARY:[F1] Race - Miami Grand Prix
 UID:f1-2027-miami-Race@codeberg.org_nixxo
 URL:https://www.formula1.com/en/racing/2027/miami
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T161545Z
+DTSTAMP:20270102T085347Z
 DESCRIPTION:Event: FORMULA 1 AWS GRAND PRIX DU CANADA 2027\nSession: Sprint
   Qualifying
 DTEND:20270521T211400Z
